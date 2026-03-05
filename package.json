@@ -1,0 +1,37 @@
+{
+  "name": "typst-web-local-editor",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node server/index.mjs --dev",
+    "build": "vite build",
+    "start": "NODE_ENV=production node server/index.mjs --prod",
+    "download-typst": "node scripts/download-typst.mjs",
+    "one-click": "node scripts/one-click.mjs"
+  },
+  "dependencies": {
+    "@codemirror/commands": "latest",
+    "@codemirror/language": "latest",
+    "@codemirror/search": "latest",
+    "@codemirror/state": "latest",
+    "@codemirror/view": "latest",
+    "compression": "latest",
+    "express": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "sirv": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "latest",
+    "adm-zip": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  }
+}
